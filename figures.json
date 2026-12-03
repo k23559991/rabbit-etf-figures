@@ -32,6 +32,11 @@
     "y10": null,
     "y15": null,
     "y5": 24.16
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 0.97
    }
   },
   "091160": {
@@ -49,6 +54,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 0.11
    }
   },
   "102110": {
@@ -66,6 +76,11 @@
     "y10": null,
     "y15": null,
     "y5": 6.91
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 1.76
    }
   },
   "114800": {
@@ -117,6 +132,11 @@
     "y10": null,
     "y15": null,
     "y5": 21.36
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 0.58
    }
   },
   "148020": {
@@ -134,6 +154,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 1.68
    }
   },
   "229200": {
@@ -151,6 +176,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 0.22
    }
   },
   "233740": {
@@ -219,6 +249,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 1.04
    }
   },
   "379800": {
@@ -236,6 +271,11 @@
     "y10": null,
     "y15": null,
     "y5": 14.89
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 2.21
    }
   },
   "379810": {
@@ -253,6 +293,11 @@
     "y10": null,
     "y15": null,
     "y5": 16.82
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 1.21
    }
   },
   "396500": {
@@ -270,6 +315,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 0.61
    }
   },
   "459580": {
@@ -287,6 +337,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 2.95
    }
   },
   "488080": {
@@ -304,6 +359,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 0.04
    }
   },
   "488770": {
@@ -321,6 +381,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2026-12-03",
+    "basis": "TTM",
+    "value": 1.41
    }
   },
   "494310": {
@@ -1357,5 +1422,5 @@
   }
  },
  "updatedAt": "2026-12-03",
- "version": 2
+ "version": 3
 }
