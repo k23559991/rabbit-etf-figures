@@ -34,9 +34,9 @@
     "y5": 24.16
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.97
+    "value": 2.12
    }
   },
   "091160": {
@@ -56,9 +56,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.11
+    "value": 0.88
    }
   },
   "102110": {
@@ -78,9 +78,9 @@
     "y5": 6.91
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.76
+    "value": 1.87
    }
   },
   "114800": {
@@ -98,6 +98,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2027-01-01",
+    "basis": "TTM",
+    "value": 1.68
    }
   },
   "122630": {
@@ -115,6 +120,11 @@
     "y10": null,
     "y15": null,
     "y5": null
+   },
+   "distributionRate": {
+    "asOf": "2027-01-01",
+    "basis": "TTM",
+    "value": 0.43
    }
   },
   "133690": {
@@ -134,9 +144,9 @@
     "y5": 21.36
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.58
+    "value": 0.57
    }
   },
   "148020": {
@@ -156,9 +166,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.68
+    "value": 1.79
    }
   },
   "229200": {
@@ -178,9 +188,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.22
+    "value": 0.33
    }
   },
   "233740": {
@@ -251,9 +261,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.04
+    "value": 1.03
    }
   },
   "379800": {
@@ -273,9 +283,9 @@
     "y5": 14.89
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 2.21
+    "value": 2.19
    }
   },
   "379810": {
@@ -295,9 +305,9 @@
     "y5": 16.82
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.21
+    "value": 1.18
    }
   },
   "396500": {
@@ -317,9 +327,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.61
+    "value": 0.69
    }
   },
   "459580": {
@@ -339,9 +349,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 2.95
+    "value": 2.99
    }
   },
   "488080": {
@@ -383,9 +393,9 @@
     "y5": null
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.41
+    "value": 3.7
    }
   },
   "494310": {
@@ -422,9 +432,9 @@
     "y5": 15.2
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 3.41
+    "value": 2.93
    }
   },
   "AVUV": {
@@ -444,9 +454,9 @@
     "y5": 11.17
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.28
+    "value": 1.57
    }
   },
   "DGRO": {
@@ -454,9 +464,9 @@
    "conservative": 8,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-09-30",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.98
+    "value": 2.01
    },
    "listingDate": "2014-06-10",
    "lockedReason": "y15: 상장 2014-06-10으로 15년 기간 없음.",
@@ -477,9 +487,9 @@
    "conservative": 6.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 5.22
+    "value": 4.98
    },
    "listingDate": "2016-12-13",
    "lockedReason": "y10·y15: 발행사 성과표에 10년 열 '—' 표시. 상장 2016-12-13으로 2026-09-30 기준 10년 미경과(약 9.8년).",
@@ -500,9 +510,9 @@
    "conservative": 7,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-22",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 3.43
+    "value": 3.66
    },
    "listingDate": "2003-11-03",
    "lockedReason": "y15: 발행사 팩트시트 표에 15년 열 없음 (1·3·5·10년+설정 이후만 게재).",
@@ -523,9 +533,9 @@
    "conservative": 6.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-23",
-    "basis": "approx",
-    "value": 12
+    "asOf": "2027-01-01",
+    "basis": "TTM",
+    "value": 12.04
    },
    "listingDate": "2014-01-06",
    "lockedReason": "y15: 상장 2014-01-06으로 2026-09-30 기준 15년 기간 없음(약 12.7년).",
@@ -546,9 +556,9 @@
    "conservative": 8,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 11.83
+    "value": 11.12
    },
    "listingDate": "2023-10-24",
    "lockedReason": "y5·y10·y15: 상장 2023-10-24로 해당 기간 없음.",
@@ -569,9 +579,9 @@
    "conservative": 7.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 9.27
+    "value": 8.74
    },
    "listingDate": "2023-10-24",
    "lockedReason": "y5·y10·y15: 상장 2023-10-24로 해당 기간 없음.",
@@ -592,9 +602,9 @@
    "conservative": 7,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-22",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 3.43
+    "value": 3.02
    },
    "listingDate": "2011-03-29",
    "lockedReason": "y15: 발행사 팩트시트 표에 15년 열 없음 (1·3·5·10년+설정 이후만 게재).",
@@ -627,9 +637,9 @@
     "y5": 9.04
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 3.47
+    "value": 2.54
    }
   },
   "ISPY": {
@@ -637,9 +647,9 @@
    "conservative": 7.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 6.51
+    "value": 6.55
    },
    "listingDate": "2023-12-18",
    "lockedReason": "y5·y10·y15: 상장 2023-12-18로 해당 기간 없음.",
@@ -672,9 +682,9 @@
     "y5": 13.76
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.13
+    "value": 1.2
    }
   },
   "IWMI": {
@@ -682,9 +692,9 @@
    "conservative": 5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-10-31",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 14.21
+    "value": 15.85
    },
    "listingDate": "2024-06-24",
    "lockedReason": "y5·y10·y15: 상장 2024-06-24로 해당 기간 없음.",
@@ -705,9 +715,9 @@
    "conservative": 7,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 8.41
+    "value": 8.24
    },
    "listingDate": "2020-05-20",
    "lockedReason": "y10·y15: 상장 2020-05-20으로 해당 기간 없음.",
@@ -728,9 +738,9 @@
    "conservative": 8.2,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 13.67
+    "value": 13.02
    },
    "listingDate": "2022-05-03",
    "lockedReason": "y5·y10·y15: 상장 2022-05-03으로 해당 기간 없음.",
@@ -751,9 +761,9 @@
    "conservative": 11,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.2
+    "value": 0.33
    },
    "listingDate": "2006-06-21",
    "lockedReason": "y15: ProShares 공식 2026-09-30 NAV 팩트시트 미확인으로 잠금. (참고: FinanceCharts 시장가 기준 10년 51.44%는 발행사 NAV 31.92%와 크게 어긋나 검증 근거로 사용하지 않음.)",
@@ -786,9 +796,9 @@
     "y5": 16.33
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.46
+    "value": 0.53
    }
   },
   "QQQI": {
@@ -796,9 +806,9 @@
    "conservative": 8,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 15.37
+    "value": 15.18
    },
    "listingDate": "2024-01-29",
    "lockedReason": "y5·y10·y15: 상장 2024-01-29로 해당 기간 없음.",
@@ -831,9 +841,9 @@
     "y5": 16.4
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.48
+    "value": 0.54
    }
   },
   "QYLD": {
@@ -841,9 +851,9 @@
    "conservative": 6,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 11.93
+    "value": 15.68
    },
    "listingDate": "2013-12-11",
    "lockedReason": "y15: 상장 2013-12-11로 2026-09-30 기준 15년 기간 없음(약 12.8년).",
@@ -864,9 +874,9 @@
    "conservative": 8,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-08-31",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 16.8
+    "value": 10.6
    },
    "listingDate": "2020-09-18",
    "lockedReason": "y10·y15: 상장 2020-09-18로 해당 기간 없음.",
@@ -887,9 +897,9 @@
    "conservative": 4,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 12.01
+    "value": 12.31
    },
    "listingDate": "2019-04-17",
    "lockedReason": "y10·y15: 상장 2019-04-17로 해당 기간 없음.",
@@ -922,9 +932,9 @@
     "y5": 9.48
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 2.96
+    "value": 3.06
    }
   },
   "SCHG": {
@@ -944,9 +954,9 @@
     "y5": 14.71
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.42
+    "value": 0.48
    }
   },
   "SMH": {
@@ -966,9 +976,9 @@
     "y5": 37.37
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.24
+    "value": 0.33
    }
   },
   "SPHY": {
@@ -976,9 +986,9 @@
    "conservative": 4,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-19",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 7.46
+    "value": 7.6
    },
    "listingDate": "2012-06-18",
    "lockedReason": "y15: 상장 2012-06-18로 15년 기간 없음 (기준일 2026-09-30 기준 약 14.3년).",
@@ -1033,9 +1043,9 @@
     "y5": 13.65
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.03
+    "value": 1.1
    }
   },
   "SPYI": {
@@ -1043,9 +1053,9 @@
    "conservative": 7.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 12.95
+    "value": 12.52
    },
    "listingDate": "2022-08-30",
    "lockedReason": "y5·y10·y15: 상장 2022-08-30으로 해당 기간 없음.",
@@ -1078,9 +1088,9 @@
     "y5": 13.76
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.05
+    "value": 1.16
    }
   },
   "SSO": {
@@ -1088,9 +1098,9 @@
    "conservative": 9.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.85
+    "value": 0.95
    },
    "listingDate": "2006-06-21",
    "lockedReason": "y5·y10·y15: ProShares 공식 공시에서 해당 기간 미확인으로 잠금(2차 출처 인용값은 검증 근거로 쓰지 않음).",
@@ -1111,9 +1121,9 @@
    "conservative": 10,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.18
+    "value": 1.19
    },
    "listingDate": "2010-02-09",
    "lockedReason": "y5·y10·y15: ProShares 공식 공시에서 해당 기간 미확인으로 잠금(2차 출처 인용값은 검증 근거로 쓰지 않음).",
@@ -1146,9 +1156,9 @@
     "y5": 10.32
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 2.5
+    "value": 2.88
    }
   },
   "VGT": {
@@ -1168,9 +1178,9 @@
     "y5": 20.92
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.44
+    "value": 0.42
    }
   },
   "VIG": {
@@ -1178,9 +1188,9 @@
    "conservative": 8,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-09-30",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.56
+    "value": 1.59
    },
    "listingDate": "2006-04-21",
    "lockedReason": "y15: 발행사 팩트시트 표에 15년 열 없음 (1·3·5·10년+설정 이후만 게재).",
@@ -1213,9 +1223,9 @@
     "y5": 13.75
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.09
+    "value": 1.16
    }
   },
   "VT": {
@@ -1235,9 +1245,9 @@
     "y5": 11.34
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.58
+    "value": 1.66
    }
   },
   "VTI": {
@@ -1257,9 +1267,9 @@
     "y5": 12.56
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.08
+    "value": 1.16
    }
   },
   "VTV": {
@@ -1279,9 +1289,9 @@
     "y5": 12.43
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 1.85
+    "value": 1.95
    }
   },
   "VUG": {
@@ -1301,9 +1311,9 @@
     "y5": 13.87
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 0.42
+    "value": 0.47
    }
   },
   "VXUS": {
@@ -1323,9 +1333,9 @@
     "y5": 9.35
    },
    "distributionRate": {
-    "asOf": "2026-12-03",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 2.45
+    "value": 2.78
    }
   },
   "VYM": {
@@ -1333,9 +1343,9 @@
    "conservative": 7.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-09-30",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 2.37
+    "value": 2.36
    },
    "listingDate": "2006-11-10",
    "lockedReason": "y15: 발행사 팩트시트 표에 15년 열 없음 (1·3·5·10년+설정 이후만 게재).",
@@ -1356,9 +1366,9 @@
    "conservative": 7.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-22",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 3.91
+    "value": 3.88
    },
    "listingDate": "2016-02-25",
    "lockedReason": "y15: 상장 2016-02-25로 15년 기간 없음.",
@@ -1379,9 +1389,9 @@
    "conservative": 6,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-20",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 11.92
+    "value": 12.37
    },
    "listingDate": "2013-06-21",
    "lockedReason": "y15: 상장 2013-06-21로 2026-09-30 기준 15년 기간 없음(약 13.3년).",
@@ -1402,9 +1412,9 @@
    "conservative": 7.5,
    "currency": "USD",
    "distributionRate": {
-    "asOf": "2026-11-21",
+    "asOf": "2027-01-01",
     "basis": "TTM",
-    "value": 13.88
+    "value": 6.02
    },
    "listingDate": "2020-09-18",
    "lockedReason": "y10·y15: 상장 2020-09-18로 해당 기간 없음.",
@@ -1421,6 +1431,6 @@
    }
   }
  },
- "updatedAt": "2026-12-03",
- "version": 3
+ "updatedAt": "2027-01-01",
+ "version": 4
 }
